@@ -4,26 +4,26 @@ This Wiki is a **pointer**, not the source of truth.
 
 Authoritative documentation is reviewed in git under [`docs/`](https://github.com/XYAIStudio/openXYOS/tree/main/docs). Please read and send corrections there.
 
- Wiki 是入口。权威文档在仓库 [`docs/`](https://github.com/XYAIStudio/openXYOS/tree/main/docs) 中，请在里阅读和提交修正
+本 Wiki 只是入口。权威文档在仓库 [`docs/`](https://github.com/XYAIStudio/openXYOS/tree/main/docs) 中，请在那里阅读和提交修正。
 
-## Start here / 从里开始
+## Start here / 从这里开始
 
-- [README (中文)](https://github.com/XYAIStudio/openXYOS/blob/main/README.md)
+- [README (简体中文)](https://github.com/XYAIStudio/openXYOS/blob/main/README.md)
 - [README (English)](https://github.com/XYAIStudio/openXYOS/blob/main/README.en.md)
-- [Community guide / 指南](https://github.com/XYAIStudio/openXYOS/blob/main/docs/community/README.md)
+- [Community guide / 社区指南](https://github.com/XYAIStudio/openXYOS/blob/main/docs/community/README.md)
 - [Contributing](https://github.com/XYAIStudio/openXYOS/blob/main/CONTRIBUTING.md)
 - [Code of conduct](https://github.com/XYAIStudio/openXYOS/blob/main/CODE_OF_CONDUCT.md)
 - [Security policy](https://github.com/XYAIStudio/openXYOS/blob/main/SECURITY.md)
 
-## Ask the community / 向社区提
+## Ask the community / 向社区提问
 
 Do not use Issues for install or how-to questions.
 
-安装与使用题请走 Discussions，要开 Issue。
+安装与使用问题请走 Discussions，不要开 Issue。
 
 - [Welcome / 欢迎](https://github.com/XYAIStudio/openXYOS/discussions/1)
 - [Newbie Q&A / 新手问答](https://github.com/XYAIStudio/openXYOS/discussions/2)
-- [Roadmap ideas / 路图](https://github.com/XYAIStudio/openXYOS/discussions/3)
+- [Roadmap ideas / 路线图](https://github.com/XYAIStudio/openXYOS/discussions/3)
 - [Start a Q&A thread](https://github.com/XYAIStudio/openXYOS/discussions/new?category=q-a)
 - [Share an idea](https://github.com/XYAIStudio/openXYOS/discussions/new?category=ideas)
 - [Show and tell](https://github.com/XYAIStudio/openXYOS/discussions/new?category=show-and-tell)
